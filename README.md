@@ -10,7 +10,7 @@ rigctld -m 1036 -r /dev/ttyUSB0 -s 38400
 
 Next, run Direwolf in order to listen to your radio and decode packets and write back to your radio.
 ```sh
-direwolf -t 0 -d o -d h -d m -c network105-clean.conf
+direwolf -t 0 -d o -d h -d m -c network105.conf
 ```
 
 If you don't already have it, download paracon. 
